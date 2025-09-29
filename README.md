@@ -28,6 +28,10 @@ This project is a full-stack web application that enables users to generate cust
 ---
 
 ### 🧩 Architecture Overview
+
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/4945e79c-cc40-417e-8137-5578ee5f34d8" />
+
 | Layer         | Component                                                                 |
 |---------------|---------------------------------------------------------------------------|
 | Frontend      | Chatbot UI (HTML/JS) for collecting inputs and displaying pipeline code   |
