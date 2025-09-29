@@ -6,7 +6,7 @@
 ### 🧠 Summary
 This project is a full-stack web application that enables users to generate customized CI/CD pipelines using conversational inputs. It leverages Mistral LLM for prompt-driven pipeline creation, integrates with GitHub for code commits, and supports Jenkins or GitHub Actions for execution. Designed for simplicity, extensibility, and automation-first workflows.
 
-<img width="1907" height="1054" alt="image" src="https://github.com/user-attachments/assets/65b888f0-d43f-400c-9b32-c97e60a60833" />
+
 ---
 
 ### 🎯 Use Cases
